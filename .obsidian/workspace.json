@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "42312168c85f3a69",
+    "type": "split",
+    "children": [
+      {
+        "id": "57e3238376981031",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9cbd2afb2d323901",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Presentations/Marp Template/ObsMarpTmpl.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ObsMarpTmpl"
+            }
+          }
+        ]
+      },
+      {
+        "id": "555726ebc03f11e9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e59061d41ba30756",
+            "type": "leaf",
+            "state": {
+              "type": "marp-preview-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Deck Preview"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "deb00e7a18d66398",
+    "type": "split",
+    "children": [
+      {
+        "id": "79c513ce4c9f9938",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "52c7e53532fc2abd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c000c4f750d04391",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0f6dda0e2aba561d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b16fd3ac9c404631",
+    "type": "split",
+    "children": [
+      {
+        "id": "ebe2d602f3deca17",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c85b497c37dd98e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Presentations/Marp Template/ObsMarpTmpl.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for ObsMarpTmpl"
+            }
+          },
+          {
+            "id": "839e1f0f2728fd28",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Presentations/Marp Template/ObsMarpTmpl.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from ObsMarpTmpl"
+            }
+          },
+          {
+            "id": "bff9d9c828cbe6b2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "be6578d587528eb2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "55a4024eb49c48d1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Presentations/Marp Template/ObsMarpTmpl.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of ObsMarpTmpl"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "marp-slides:Show Slide Preview": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "e59061d41ba30756",
+  "lastOpenFiles": [
+    "Presentations/Marp Template/ObsMarpTmpl.html",
+    "Presentations/Marp Template/assets/ACEP Logo-100px.png",
+    "Presentations/Marp Template/assets/UAF-100px.png",
+    "README.md",
+    "Presentations/Marp Template/ObsMarpTmpl.md",
+    "Presentations/Marp Template/assets",
+    "Presentations/Marp Template",
+    "Presentations"
+  ]
+}
