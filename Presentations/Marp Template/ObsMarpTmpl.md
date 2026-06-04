@@ -11,7 +11,7 @@ footer: Obsidian Marp Template | John Haverlack | UAF ACEP
 - 🏛️ University of Alaska Fairbanks
 - 🗓️ 2026-05-27
 
-![University of Alaska Fairbanks](assets/UAF-100px.png)  ![Alaska Center for Energy and Power](assets/ACEP%20Logo-100px.png)
+![h:85](assets/UAF-100px.png)  ![h:85](assets/ACEP%20Logo-100px.png)
 
 ---
 
